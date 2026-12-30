@@ -1,5 +1,9 @@
 # 鹤行 · 邵阳一中
 
+**[在线游玩精修版 · 天光 V4.3](https://hexing-shaoyang-tianguang.evenholly17.chatgpt.site/)**
+
+用新版 Edge 或 Chrome 打开，直接进入校园。首次加载约需数百 MB 流量，建议使用 Wi-Fi。模型和贴图会随视野继续加载。
+
 湖南邵阳市第一中学双清校区的非官方校园漫游。可以穿校服步行、进教室听课、在食堂吃饭、到弘毅馆打五对五，或切换机甲飞越校园。
 
 ![从天井回看教学楼](图览/天井.jpg)
@@ -12,7 +16,7 @@
 | 精修版 · 可玩资源 | V4.3 天光，含场景、光照、材质和原片对照 | [下载第 1、2 包](精修版/可玩资源/) |
 | 精修版 · 完整资源 | 可玩版全部内容、整校及教室 Blender 工程、六科课件和 Cycles 原片 | [下载第 1 至 4 包](精修版/完整资源/) |
 
-首次打开请在电脑上将下载的文件保存到本地，再用 Edge 或 Chrome 打开。浏览器需启用硬件加速。GitHub 文件预览页只显示网页代码。仓库上方的 **Code → Download ZIP** 只包含快捷版、说明和预览。精修版大文件放在 [Releases](https://github.com/liuxin200220-ui/hexing-shaoyang/releases)。
+如需离线游玩，请将文件下载到电脑，再用 Edge 或 Chrome 打开。浏览器需启用硬件加速。GitHub 文件预览页只显示网页代码。仓库上方的 **Code → Download ZIP** 只包含快捷版、说明和预览。精修版大文件放在 [Releases](https://github.com/liuxin200220-ui/hexing-shaoyang/releases)。
 
 ## 进校园以后
 

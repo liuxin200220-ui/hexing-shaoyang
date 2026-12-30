@@ -1,5 +1,9 @@
 # 精修版 · 可玩资源
 
+**[在线游玩精修版 · 天光 V4.3](https://hexing-shaoyang-tianguang.evenholly17.chatgpt.site/)**
+
+用新版 Edge 或 Chrome 打开，直接进入校园。首次加载约需数百 MB 流量，建议使用 Wi-Fi。模型和贴图会随视野继续加载。
+
 合计约 2.28 GB。每个 ZIP 都可独立解压，运行游戏需要前两个包同时在位。
 
 | 下载 | 文件名 | 大小 |
